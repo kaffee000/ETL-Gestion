@@ -90,7 +90,8 @@ def _reemplazar_fuentes(engine, tabla: str, df: pd.DataFrame) -> int:
     start_date=datetime(2026, 1, 1),
     catchup=False,
     max_active_runs=1,
-    params={"fuente_falla": Param("", type="string", description="Fuente con URL incorrecta, para la demostración")},
+    # Demo de falla desactivada: para reactivarla, descomentar la línea siguiente.
+    # params={"fuente_falla": Param("", type="string", description="Fuente con URL incorrecta, para la demostración")},
     tags=["etls", "chile", "apis", "indicadores"],
 )
 def etl_cmf_indicadores():

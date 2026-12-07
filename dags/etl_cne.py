@@ -78,11 +78,13 @@ DEFAULT_ARGS = {
     catchup=False,
     max_active_runs=1,
     max_active_tasks=4,  # limita las consultas simultáneas a la API
-    params={
-        "anio_desde": Param(1900, type="integer", description="Primer año que se recarga en dw"),
-        "anio_hasta": Param(2100, type="integer", description="Último año que se recarga en dw"),
-        "fuente_falla": Param("", type="string", description="Fuente con URL incorrecta, para la demostración"),
-    },
+    # Parámetros desactivados: el DAG corre con años 1900-2100 y sin demo de falla.
+    # Para reactivarlos, descomentar este bloque.
+    # params={
+    #     "anio_desde": Param(1900, type="integer", description="Primer año que se recarga en dw"),
+    #     "anio_hasta": Param(2100, type="integer", description="Último año que se recarga en dw"),
+    #     "fuente_falla": Param("", type="string", description="Fuente con URL incorrecta, para la demostración"),
+    # },
     tags=["etls", "chile", "apis", "cne"],
 )
 def etl_cne():
@@ -170,7 +172,7 @@ def etl_cne():
         contexto = get_current_context()
         p = contexto["params"]
         with auditoria(contexto, capa="dw") as m:
-            ejecutar_sql("dw_cne.sql", anio_desde=p["anio_desde"], anio_hasta=p["anio_hasta"])
+            ejecutar_sql("dw_cne.sql", anio_desde=p.get("anio_desde", 1900), anio_hasta=p.get("anio_hasta", 2100))
             tablas = ["fact_precio_combustible", "fact_generacion", "fact_capacidad", "fact_venta_combustible",
                       "fact_comercio_exterior", "fact_pib_regional"]
             with engine().connect() as conn:
