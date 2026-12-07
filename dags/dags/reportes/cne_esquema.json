@@ -1,0 +1,530 @@
+{
+  "estaciones": {
+    "filas": 8786,
+    "columnas": [
+      "codigo",
+      "marca",
+      "region",
+      "comuna",
+      "latitud",
+      "longitud",
+      "combustible",
+      "precio",
+      "tipo_atencion",
+      "unidad",
+      "fecha_actualizacion"
+    ],
+    "ejemplo": [
+      {
+        "codigo": "ab1510101",
+        "marca": "ABASTIBLE",
+        "region": "Arica y Parinacota",
+        "comuna": "Arica",
+        "latitud": "-18.4672066",
+        "longitud": "-70.2934421",
+        "combustible": "GLP",
+        "precio": "625.000",
+        "tipo_atencion": "Asistido",
+        "unidad": "$/m3",
+        "fecha_actualizacion": "2026-10-20"
+      },
+      {
+        "codigo": "co1410106",
+        "marca": "COPEC",
+        "region": "Arica y Parinacota",
+        "comuna": "Arica",
+        "latitud": "-18.47414466085023",
+        "longitud": "-70.30325710773468",
+        "combustible": "93",
+        "precio": "1643.000",
+        "tipo_atencion": "Asistido",
+        "unidad": "$/L",
+        "fecha_actualizacion": "2026-11-02"
+      }
+    ]
+  },
+  "distribuidores": {
+    "filas": 190,
+    "columnas": [
+      "nombre_distribuidor"
+    ],
+    "ejemplo": [
+      {
+        "nombre_distribuidor": "PETROBRAS"
+      },
+      {
+        "nombre_distribuidor": "TERPEL"
+      }
+    ]
+  },
+  "tipos_combustibles": {
+    "filas": 7,
+    "columnas": [
+      "nombre_combustible"
+    ],
+    "ejemplo": [
+      {
+        "nombre_combustible": "Gasolina 93"
+      },
+      {
+        "nombre_combustible": "Gasolina 97"
+      }
+    ]
+  },
+  "generacion": {
+    "filas": 21287,
+    "columnas": [
+      "anio",
+      "mes",
+      "central",
+      "unidad",
+      "tecnologia",
+      "clasificacion",
+      "sistema",
+      "subsistema",
+      "cut_region",
+      "cut_comuna",
+      "generacion_kwh",
+      "fecha_act"
+    ],
+    "ejemplo": [
+      {
+        "anio": 1998,
+        "mes": 1,
+        "central": "Punta Arenas",
+        "unidad": "Unidad 10 (Motor Diesel Sulzer)",
+        "tecnologia": "Petróleo Diésel",
+        "clasificacion": "Convencional",
+        "sistema": "EDELMAG",
+        "subsistema": "Punta Arenas",
+        "cut_region": 12,
+        "cut_comuna": 12101,
+        "generacion_kwh": 400.0,
+        "fecha_act": "2025-12-01"
+      },
+      {
+        "anio": 1998,
+        "mes": 1,
+        "central": "Punta Arenas",
+        "unidad": "Unidad 11 (Motor Diesel Sulzer)",
+        "tecnologia": "Petróleo Diésel",
+        "clasificacion": "Convencional",
+        "sistema": "EDELMAG",
+        "subsistema": "Punta Arenas",
+        "cut_region": 12,
+        "cut_comuna": 12101,
+        "generacion_kwh": 400.0,
+        "fecha_act": "2025-12-01"
+      }
+    ]
+  },
+  "capacidad": {
+    "filas": 1332,
+    "columnas": [
+      "sistema",
+      "subsistema",
+      "propietario",
+      "razon_social",
+      "rut",
+      "central",
+      "estado",
+      "fecha_puesta_servicio_central",
+      "anio_servicio_central",
+      "region_nombre",
+      "comuna_nombre",
+      "cod_unidad",
+      "tipo_unidad",
+      "fecha_servicio_unidad",
+      "unidades",
+      "marca_modelo",
+      "clasificacion",
+      "tipo_de_energia",
+      "potencia_bruta_mw",
+      "potencia_neta_mw",
+      "ley_ernc",
+      "medio_generacion",
+      "distribuidora",
+      "punto_conexion",
+      "combustible_1",
+      "consumo_1",
+      "unidad_1",
+      "combustible_2",
+      "consumo_2",
+      "unidad_2",
+      "combustible_3",
+      "consumo_3",
+      "unidad_3",
+      "tipo_turbina_hidraulica",
+      "gasto_m3_por_s",
+      "caida_m",
+      "coord_este_utm",
+      "coord_norte_utm",
+      "huso_utm",
+      "tipo_final",
+      "orden",
+      "fecha_act"
+    ],
+    "ejemplo": [
+      {
+        "sistema": "SEA",
+        "subsistema": "AYSEN",
+        "propietario": "EDELAYSEN",
+        "razon_social": "Empresa Eléctrica de Aisén S.A.",
+        "rut": "88.272.600-2",
+        "central": "ALTO BAGUALES 2",
+        "estado": "En Operacion",
+        "fecha_puesta_servicio_central": "01/01/2016",
+        "anio_servicio_central": "2016",
+        "region_nombre": "Región Aisén del Gral.Carlos Ibáñez del Campo",
+        "comuna_nombre": "Coihaique",
+        "cod_unidad": "G-5734",
+        "tipo_unidad": "EOLICA",
+        "fecha_servicio_unidad": "2016,0",
+        "unidades": "",
+        "marca_modelo": "",
+        "clasificacion": "ERNC",
+        "tipo_de_energia": "Eólica",
+        "potencia_bruta_mw": "0,9",
+        "potencia_neta_mw": "0,9",
+        "ley_ernc": "Si",
+        "medio_generacion": "",
+        "distribuidora": "",
+        "punto_conexion": "Interconección Aysen-Coyahqiue",
+        "combustible_1": "EOLICA",
+        "consumo_1": "",
+        "unidad_1": "",
+        "combustible_2": "",
+        "consumo_2": "",
+        "unidad_2": "",
+        "combustible_3": "",
+        "consumo_3": "",
+        "unidad_3": "",
+        "tipo_turbina_hidraulica": "",
+        "gasto_m3_por_s": "",
+        "caida_m": "",
+        "coord_este_utm": "726258,7977",
+        "coord_norte_utm": "5045322,8212",
+        "huso_utm": "18S",
+        "tipo_final": "Eólica",
+        "orden": "15",
+        "fecha_act": "2026-10-14"
+      },
+      {
+        "sistema": "SEA",
+        "subsistema": "AYSEN",
+        "propietario": "EDELAYSEN",
+        "razon_social": "Empresa Eléctrica de Aisén S.A.",
+        "rut": "88.272.600-2",
+        "central": "ALTO BAGUALES 2",
+        "estado": "En Operacion",
+        "fecha_puesta_servicio_central": "01/01/2016",
+        "anio_servicio_central": "2016",
+        "region_nombre": "Región Aisén del Gral.Carlos Ibáñez del Campo",
+        "comuna_nombre": "Coihaique",
+        "cod_unidad": "G-5735",
+        "tipo_unidad": "EOLICA",
+        "fecha_servicio_unidad": "2016,0",
+        "unidades": "",
+        "marca_modelo": "",
+        "clasificacion": "ERNC",
+        "tipo_de_energia": "Eólica",
+        "potencia_bruta_mw": "0,9",
+        "potencia_neta_mw": "0,9",
+        "ley_ernc": "Si",
+        "medio_generacion": "",
+        "distribuidora": "",
+        "punto_conexion": "Interconección Aysen-Coyahqiue",
+        "combustible_1": "EOLICA",
+        "consumo_1": "",
+        "unidad_1": "",
+        "combustible_2": "",
+        "consumo_2": "",
+        "unidad_2": "",
+        "combustible_3": "",
+        "consumo_3": "",
+        "unidad_3": "",
+        "tipo_turbina_hidraulica": "",
+        "gasto_m3_por_s": "",
+        "caida_m": "",
+        "coord_este_utm": "726258,7977",
+        "coord_norte_utm": "5045322,8212",
+        "huso_utm": "18S",
+        "tipo_final": "Eólica",
+        "orden": "15",
+        "fecha_act": "2026-10-14"
+      }
+    ]
+  },
+  "dicc_generacion": {
+    "filas": 871,
+    "columnas": [
+      "id_opreal",
+      "central",
+      "unidad",
+      "componente",
+      "combustible",
+      "tecnologia",
+      "clasificacion",
+      "codigo_central",
+      "tipo_central",
+      "region",
+      "cut_region",
+      "comuna",
+      "sistema",
+      "fecha_act"
+    ],
+    "ejemplo": [
+      {
+        "id_opreal": "eabani",
+        "central": "Abanico",
+        "unidad": "",
+        "componente": "",
+        "combustible": "",
+        "tecnologia": "Hidráulica de Pasada",
+        "clasificacion": "Convencional",
+        "codigo_central": "Abanico",
+        "tipo_central": "Pasada",
+        "region": "Región del Biobío",
+        "cut_region": 8,
+        "comuna": "Antuco",
+        "sistema": "SIC",
+        "fecha_act": "2025-12-01"
+      },
+      {
+        "id_opreal": "eagni",
+        "central": "Agni",
+        "unidad": "",
+        "componente": "",
+        "combustible": "",
+        "tecnologia": "Petróleo Diesel",
+        "clasificacion": "Convencional",
+        "codigo_central": "Agni",
+        "tipo_central": "Termica",
+        "region": "Región Metropolitana de Santiago",
+        "cut_region": 13,
+        "comuna": "Quilicura",
+        "sistema": "SIC",
+        "fecha_act": "2025-12-01"
+      }
+    ]
+  },
+  "ventas": {
+    "filas": 13249,
+    "columnas": [
+      "anio",
+      "region_cod",
+      "region_nombre",
+      "grupo_combustible",
+      "tipo_combustible",
+      "tipo_de_venta",
+      "volumen_m3",
+      "mes",
+      "fecha_act"
+    ],
+    "ejemplo": [
+      {
+        "anio": 2016,
+        "region_cod": 1,
+        "region_nombre": "Región de Tarapacá",
+        "grupo_combustible": "Petróleo Diesel",
+        "tipo_combustible": "Petróleo Diésel B1",
+        "tipo_de_venta": "Empresa Distribuidora",
+        "volumen_m3": " 20.423 ",
+        "mes": 1,
+        "fecha_act": "2025-12-01"
+      },
+      {
+        "anio": 2016,
+        "region_cod": 1,
+        "region_nombre": "Región de Tarapacá",
+        "grupo_combustible": "Petróleo Diesel",
+        "tipo_combustible": "Petróleo Diésel A1",
+        "tipo_de_venta": "Empresa Distribuidora",
+        "volumen_m3": " - ",
+        "mes": 1,
+        "fecha_act": "2025-12-01"
+      }
+    ]
+  },
+  "importacion": {
+    "filas": 67132,
+    "columnas": [
+      "anio",
+      "mes",
+      "aduana",
+      "pais_origen",
+      "pais_adquisicion",
+      "puerto_embarque",
+      "puerto_desembarque",
+      "via_transporte",
+      "clausula_compra",
+      "arancel",
+      "tipo_arancel_reporte",
+      "cif",
+      "cantidad_mercancias",
+      "unidad_medida",
+      "fecha_act"
+    ],
+    "ejemplo": [
+      {
+        "anio": 2002,
+        "mes": 6,
+        "aduana": "TALCAHUANO",
+        "pais_origen": "ARGENTINA",
+        "pais_adquisicion": "ARGENTINA",
+        "puerto_embarque": "OTROS PTOS.ARGENTINA",
+        "puerto_desembarque": "OTROS PTOS. CHILENOS",
+        "via_transporte": "CARRETERO",
+        "clausula_compra": "FOB",
+        "arancel": "27101940",
+        "tipo_arancel_reporte": "Diesel",
+        "cif": "24729,9",
+        "cantidad_mercancias": "109163",
+        "unidad_medida": "KN",
+        "fecha_act": "2026-10-14"
+      },
+      {
+        "anio": 2002,
+        "mes": 6,
+        "aduana": "OSORNO",
+        "pais_origen": "ARGENTINA",
+        "pais_adquisicion": "ARGENTINA",
+        "puerto_embarque": "OTROS PTOS.ARGENTINA",
+        "puerto_desembarque": "OTROS PTOS. CHILENOS",
+        "via_transporte": "CARRETERO",
+        "clausula_compra": "FOB",
+        "arancel": "27101940",
+        "tipo_arancel_reporte": "Diesel",
+        "cif": "11225,51",
+        "cantidad_mercancias": "47498",
+        "unidad_medida": "KN",
+        "fecha_act": "2026-10-14"
+      }
+    ]
+  },
+  "exportacion": {
+    "filas": 9209,
+    "columnas": [
+      "anio",
+      "mes",
+      "aduana",
+      "pais_destino",
+      "puerto_embarque",
+      "puerto_desembarque",
+      "via_transporte",
+      "clausula_venta",
+      "arancel",
+      "tipo_arancel_reporte",
+      "cif",
+      "cantidad_mercancias",
+      "unidad_medida",
+      "tipo_carga",
+      "fecha_act"
+    ],
+    "ejemplo": [
+      {
+        "anio": 2002,
+        "mes": 2,
+        "aduana": "IQUIQUE",
+        "pais_destino": "BOLIVIA",
+        "puerto_embarque": "CHUNGARA",
+        "puerto_desembarque": "OTROS PUERTOS DE AMERICA",
+        "via_transporte": "CARRETERO",
+        "clausula_venta": "FOB",
+        "arancel": "27101940",
+        "tipo_arancel_reporte": "Diesel",
+        "cif": "5458,7",
+        "cantidad_mercancias": "25200",
+        "unidad_medida": "KN",
+        "tipo_carga": "GENERAL",
+        "fecha_act": "2026-10-14"
+      },
+      {
+        "anio": 2002,
+        "mes": 2,
+        "aduana": "IQUIQUE",
+        "pais_destino": "BOLIVIA",
+        "puerto_embarque": "CHUNGARA",
+        "puerto_desembarque": "OTROS PUERTOS DE AMERICA",
+        "via_transporte": "CARRETERO",
+        "clausula_venta": "FOB",
+        "arancel": "27101940",
+        "tipo_arancel_reporte": "Diesel",
+        "cif": "5822,61",
+        "cantidad_mercancias": "26880",
+        "unidad_medida": "KN",
+        "tipo_carga": "GENERAL",
+        "fecha_act": "2026-10-14"
+      }
+    ]
+  },
+  "pib_regional": {
+    "filas": 105,
+    "columnas": [
+      "fecha",
+      "anio",
+      "region_nombre",
+      "region_cod",
+      "pib_regional_ega",
+      "fecha_act"
+    ],
+    "ejemplo": [
+      {
+        "fecha": "2013-01-01",
+        "anio": 2013,
+        "region_nombre": "Región de Arica y Parinacota",
+        "region_cod": 15,
+        "pib_regional_ega": "13,71443532",
+        "fecha_act": "2025-12-01"
+      },
+      {
+        "fecha": "2014-01-01",
+        "anio": 2014,
+        "region_nombre": "Región de Arica y Parinacota",
+        "region_cod": 15,
+        "pib_regional_ega": "14,1664037",
+        "fecha_act": "2025-12-01"
+      }
+    ]
+  },
+  "regiones": {
+    "filas": 16,
+    "columnas": [
+      "cod_region",
+      "nom_region"
+    ],
+    "ejemplo": [
+      {
+        "cod_region": "01",
+        "nom_region": "Tarapacá"
+      },
+      {
+        "cod_region": "02",
+        "nom_region": "Antofagasta"
+      }
+    ]
+  },
+  "comunas": {
+    "filas": 346,
+    "columnas": [
+      "cod_region",
+      "nom_region",
+      "cod_comuna",
+      "nom_comuna"
+    ],
+    "ejemplo": [
+      {
+        "cod_region": "01",
+        "nom_region": "Tarapacá",
+        "cod_comuna": "01101",
+        "nom_comuna": "Iquique"
+      },
+      {
+        "cod_region": "01",
+        "nom_region": "Tarapacá",
+        "cod_comuna": "01107",
+        "nom_comuna": "Alto Hospicio"
+      }
+    ]
+  }
+}
